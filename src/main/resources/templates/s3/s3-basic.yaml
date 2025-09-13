@@ -2,9 +2,9 @@ AWSTemplateFormatVersion: "2010-09-09"
 Description:
 Resources:
   ClintWoodS3Bucket: #logical ID, its for users to refer to the resource
-    Type: AWS::S3::Bucket
+    Type: AWS::S3::Bucket #type of resource, here its S3 bucket
     Properties:
-      BucketName: client-eastwood-s3-bucket-GXA6IGB2SXK9ZUPP
-      Tags:
+      BucketName: client-eastwood-s3-bucket-GXA6IGB2SXK9ZUPP #name of the bucket, must be globally unique across all AWS users
+      Tags: #tags for the bucket, useful for identifying and organizing resources
         - Key: ClintWood
           Value: basic-s3-ClintEast
