@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description:
+Resources:
+  ClintWoodS3Bucket: #logical ID, its for users to refer to the resource
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: client-eastwood-s3-bucket-GXA6IGB2SXK9ZUPP
+      Tags:
+        - Key: ClintWood
+          Value: basic-s3-ClintEast
